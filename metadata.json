@@ -1,0 +1,9 @@
+{
+  "name": "souuuuuuka",
+  "description": "A comprehensive Android-style marketplace MVP featuring distinct Seller and Buyer interfaces, powered by Gemini for semantic search, product description enhancement, and AI voice explanations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
